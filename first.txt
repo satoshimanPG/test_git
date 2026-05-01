@@ -2,3 +2,4 @@ aiueotest
 first
 add 2026/05/01
 git status の確認
+おーいgitの練習をしているよ
